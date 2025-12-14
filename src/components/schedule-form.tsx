@@ -88,7 +88,7 @@ export function ScheduleForm({
         {/* Time Picker Section */}
         <Card>
           <CardContent className="pt-6">
-            <TimePicker times={times} onChange={setTimes} maxTimes={5} />
+            <TimePicker times={times} onChange={setTimes} />
           </CardContent>
         </Card>
 
